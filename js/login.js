@@ -67,6 +67,3 @@ formulaire.addEventListener("submit", async (e) => {
     bouton.textContent = "Se connecter";
   }
 });
-```[cite: 2, 8, 9, 10, 16, 17, 18]
-
-Envoyez-moi le fichier suivant lorsque vous êtes prête !
