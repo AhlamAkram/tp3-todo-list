@@ -151,6 +151,3 @@ boutonsFiltre.forEach((bouton) => {
 
 // Lancement au chargement de la page
 chargerTaches();
-```[cite: 6, 8, 9, 10, 11, 18, 19]
-
-Avez-vous d'autres fichiers à me montrer (comme `login.html` ou `todo.html`) pour que je vérifie tout ensemble ?
